@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body { background: radial-gradient(ellipse at top, #16233d, #090e1a 70%) fixed #090e1a; color: #e8e2d0; }
+
+@layer components {
+  .panel { @apply rounded-lg border border-amber-200/20 bg-slate-900/70 p-4; }
+  .title { @apply font-serif text-xl tracking-wide text-amber-200; }
+  .btn { @apply min-h-10 rounded border border-amber-200/40 px-3 text-sm hover:bg-amber-200/10 disabled:opacity-40 disabled:hover:bg-transparent; }
+  .btn-on { @apply border-amber-300 bg-amber-300 text-slate-900 hover:bg-amber-200; }
+  .field { @apply min-h-10 min-w-36 flex-1 rounded border border-slate-600 bg-slate-950 px-3; }
+}
